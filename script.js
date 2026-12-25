@@ -56,13 +56,10 @@
       const value = el.getAttribute(lang === "zh" ? "data-zh" : "data-en");
       if (value === null) return;
       if (el.querySelector("a.inline-link")) {
-        if (lang === "zh") {
-          el.innerHTML =
-            '點擊任一作品可放大細賞。若欲了解尺寸、媒材與收藏資訊，歡迎來信洽詢 <a href="mailto:gingerlai@gingi.com" class="inline-link">gingerlai@gingi.com</a>。';
-        } else {
-          el.innerHTML =
-            'Click any piece to view in full screen. For dimensions, materials, and acquisition inquiries, contact <a href="mailto:gingerlai@gingi.com" class="inline-link">gingerlai@gingi.com</a>.';
-        }
+        el.innerHTML = value.replace(
+          /gingerlai@gingi\.com/g,
+          '<a href="mailto:gingerlai@gingi.com" class="inline-link">gingerlai@gingi.com</a>'
+        );
       } else {
         el.textContent = value;
       }

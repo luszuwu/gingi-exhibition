@@ -395,14 +395,13 @@ code {
 }
 
 .hero-frame-main {
-  background: #ffffff;
+  background: var(--obsidian-card);
 }
 
 .hero-frame-main img {
   aspect-ratio: 4 / 3;
-  object-fit: contain;
-  padding: 16px;
-  background: #ffffff;
+  object-fit: cover;
+  object-position: center 42%;
 }
 
 .hero-frame-accent {
@@ -585,6 +584,10 @@ code {
   transform: translateY(-4px);
 }
 
+.gallery-card.card-feature {
+  grid-column: span 12;
+}
+
 .gallery-card.card-wide {
   grid-column: span 7;
 }
@@ -595,6 +598,18 @@ code {
 
 .gallery-card.card-third {
   grid-column: span 4;
+}
+
+.gallery-img-wrap.painting-feature-wrap {
+  aspect-ratio: 16 / 10;
+}
+
+.gallery-img-wrap.painting-feature-wrap img {
+  object-position: center 42%;
+}
+
+.gallery-img-wrap.painting-pair-wrap {
+  aspect-ratio: 4 / 3;
 }
 
 .gallery-img-wrap.painting-img-wrap {
@@ -621,11 +636,11 @@ code {
   aspect-ratio: 4 / 5;
 }
 
-.gallery-card[data-index="0"] .gallery-img-wrap {
+.gallery-card[data-code="G-01"] .gallery-img-wrap {
   background: #ffffff;
 }
 
-.gallery-card[data-index="0"] .gallery-img-wrap img {
+.gallery-card[data-code="G-01"] .gallery-img-wrap img {
   object-fit: contain;
   padding: 18px;
 }
@@ -704,7 +719,8 @@ code {
   line-height: 1.75;
 }
 
-/* Paintings Subsection */
+/* Exhibition Subsections */
+.exhibition-subsection,
 .paintings-subsection {
   margin-top: clamp(64px, 8vw, 96px);
   padding-top: clamp(48px, 6vw, 72px);
@@ -1267,6 +1283,10 @@ code {
   .gallery-card.card-tall,
   .gallery-card.card-third {
     grid-column: span 12;
+  }
+
+  .gallery-img-wrap.painting-feature-wrap {
+    aspect-ratio: 4 / 3;
   }
 
   .timeline-item {
