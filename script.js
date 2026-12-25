@@ -49,7 +49,7 @@
     document.documentElement.lang = lang === "zh" ? "zh-Hant" : "en";
     document.title =
       lang === "zh"
-        ? "GINGI天喻坊｜Dr. Ginger Lai Art & Jewelry 線上藝術與能量珠寶特展"
+        ? "GINGI天喻坊｜賴靜緣博士 Dr. Ginger Lai 線上藝術與能量珠寶特展"
         : "GINGI™ | Dr. Ginger Lai Art & Jewelry Online Exhibition";
 
     translatable.forEach((el) => {
