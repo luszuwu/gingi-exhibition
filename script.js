@@ -18,7 +18,7 @@
   const siteNav = document.getElementById("siteNav");
   const navLinks = siteNav ? Array.from(siteNav.querySelectorAll(".nav-link")) : [];
 
-  const galleryCards = Array.from(document.querySelectorAll(".gallery-card"));
+  const galleryCards = Array.from(document.querySelectorAll(".gallery-card, [data-lightbox-item='true']"));
   const lightbox = document.getElementById("lightbox");
   const lightboxBackdrop = document.getElementById("lightboxBackdrop");
   const lightboxClose = document.getElementById("lightboxClose");
@@ -62,14 +62,6 @@
         } else {
           el.innerHTML =
             'Click any piece to view in full screen. For dimensions, materials, and acquisition inquiries, contact <a href="mailto:gingerlai@gingi.com" class="inline-link">gingerlai@gingi.com</a>.';
-        }
-      } else if (el.querySelector("code")) {
-        if (lang === "zh") {
-          el.innerHTML =
-            '（若您有單幅畫作高清圖檔，隨時可放入 <code>assets/</code> 資料夾擴充線上畫廊）';
-        } else {
-          el.innerHTML =
-            '(High-resolution painting images can be added to the <code>assets/</code> folder anytime to expand this gallery.)';
         }
       } else {
         el.textContent = value;
